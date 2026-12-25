@@ -6,7 +6,7 @@
 
 ## Έναρξη v1.0.0
 
-Η αρχική σελίδα είναι το [index.html](index.html). Για GitHub Pages η προβλεπόμενη διεύθυνση είναι https://itzortzak.github.io/Epitaphios-2.0/ (απαιτείται ενεργοποίηση και επιβεβαίωση δημοσίευσης). Για τοπική χρήση, από τη ρίζα:
+Η αρχική σελίδα είναι το [index.html](index.html). **[Παίξε τη δημόσια έκδοση v1.0.0 στο GitHub Pages](https://itzortzak.github.io/Epitaphios-2.0/)**. Η ανάπτυξη από main / (root) και η λειτουργία της εφαρμογής στο δημόσιο HTTPS URL επιβεβαιώθηκαν στις 25/12/2026. Για τοπική χρήση, από τη ρίζα:
 
     python -m http.server 8000 --bind 127.0.0.1
 

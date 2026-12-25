@@ -3,13 +3,15 @@
  * A clear operation explicitly removes only this project's own keys.
  */
 import {MODES} from "./engine.mjs";
-const PREFIX="epitaphios2:v1:";
+const PREFIXES=Object.freeze({alpha:"epitaphios2:v1:",beta:"epitaphios2:beta:v1:"});
 const modes=new Set(MODES);
 const assert=(ok,m)=>{if(!ok)throw new Error(m);};
 const checkMode=mode=>{assert(modes.has(mode),"Άγνωστος τρόπος παιχνιδιού.");return mode;};
-const activeKey=mode=>PREFIX+"active:"+mode;
-const progressKey=mode=>PREFIX+"progress:"+mode;
-export function createPersistence(engine,{optIn=false,classroomOptIn=false,storage}={}){
+export function createPersistence(engine,{optIn=false,classroomOptIn=false,storage,namespace="alpha"}={}){
+  assert(Object.hasOwn(PREFIXES,namespace),"Μη έγκυρος χώρος αποθήκευσης.");
+  const prefix=PREFIXES[namespace];
+  const activeKey=mode=>prefix+"active:"+mode;
+  const progressKey=mode=>prefix+"progress:"+mode;
   assert(typeof optIn==="boolean"&&typeof classroomOptIn==="boolean","Μη έγκυρη επιλογή τοπικής αποθήκευσης.");
   const memory=new Map(),notices=new Set();
   let disk=null;

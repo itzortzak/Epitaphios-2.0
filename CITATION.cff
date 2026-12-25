@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Για αναφορά στην εκπαιδευτική εφαρμογή χρησιμοποιήστε τα ακόλουθα στοιχεία."
+title: "Epitaphios 2.0: Λόγος, πόλη, πολίτης"
+type: software
+authors:
+  - given-names: Ioannis K.
+    family-names: Tzortzakakis
+    orcid: "https://orcid.org/0009-0002-6179-1582"
+version: 1.0.0
+date-released: 2026-12-25
+repository-code: "https://github.com/itzortzak/Epitaphios-2.0"

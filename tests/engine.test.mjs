@@ -284,3 +284,14 @@ test("48 full simulated games: round-trip every state, varied actions and indepe
     if(cfg.mode==="classroom"){const rows=engine.standings(h);assert(rows.every(x=>x.done===cfg.length));assert.equal(rows.reduce((sum,r)=>sum+r.points,0),expected);assert(rows.every(x=>x.rank===1+rows.filter(y=>y.points>x.points).length));}
   }
 });
+test("Stage 5 regression — four team labels agree in live view, standings and CSV",()=>{
+  const h=launch({mode:"classroom",length:4,teams:4});
+  const labels=["Α","Β","Γ","Δ"];
+  for(let i=0;i<16;i++){
+    const v=engine.view(h,t+i);
+    assert.deepEqual(v.standings.map(x=>x.label),labels);
+    assert.equal(v.teamLabel,labels[i%4]);
+    assert(engine.pass(h,t+i));assert(engine.reveal(h,t+i));assert(engine.advance(h,t+i));
+  }
+  assert.deepEqual(engine.exportCSV(h).trim().split("\r\n").slice(1).map(row=>row.split(",")[1].replaceAll('"',"")),Array.from({length:16},(_,i)=>labels[i%4]));
+});

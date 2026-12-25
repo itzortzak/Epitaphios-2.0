@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-const bank = JSON.parse(readFileSync(new URL("../data/questions.json", import.meta.url), "utf8"));
+const bank = JSON.parse(readFileSync(new URL("../data/"+(process.env.EPITAPHIOS_TEST_DATA==="beta"?"beta/":"")+"questions.json", import.meta.url), "utf8"));
 const { questions, question_count, sources, unit_map } = bank;
 const norm = s => s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 assert.equal(bank.correct_index_base, 0);

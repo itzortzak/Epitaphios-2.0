@@ -1,10 +1,10 @@
 /**
- * Epitaphios 2.0 — Stage 4 engine, v0.4.0.
+ * Epitaphios 2.0 — Stage 4 engine, v0.4.1.
  * Browser/Node ES module. No DOM, network, dependencies or global timers.
  * The UI must use view() rather than the serialized internal state.
  * All timing uses an explicit millisecond clock (default Date.now()).
  */
-export const ENGINE_VERSION = "0.4.0";
+export const ENGINE_VERSION = "0.4.1";
 export const DIFF = Object.freeze(["easy","medium","hard"]);
 export const MODES = Object.freeze(["practice","challenge","classroom"]);
 export const CATEGORIES = Object.freeze(["INTRO","CONTENT","INTERPRETATION","LEXIS","GRAMMAR","SYNTAX","RHETORIC","CRITICAL","SYNTHESIS"]);
@@ -170,6 +170,9 @@ const uuid=()=>Array.from(globalThis.crypto.getRandomValues(new Uint8Array(16)),
 /** A verified, isolated engine instance. Session/offer handles are opaque. */
 export async function createEngine(bankBytes,rulesInput){
   const r=freeze(validateRules(copy(rulesInput))),{bank,hash}=await verifyBank(bankBytes,r);
+  // The Stage 3 rule stores labels as a comma-separated string. Normalize once.
+  const teamLabels=typeof r.progress.team_labels==="string"?r.progress.team_labels.split(",").map(x=>x.trim()):r.progress.team_labels;
+  assert(equal(teamLabels,["Α","Β","Γ","Δ"]),"Μη έγκυρες ετικέτες ομάδων.");
   const qs=bank.questions,byId=new Map(qs.map(q=>[q.id,q])),offers=new WeakMap(),sessions=new WeakMap();
   const session=h=>{const s=sessions.get(h);assert(s,"Άγνωστη συνεδρία.");return s;};
   const current=s=>s.slots[s.cursor];
@@ -298,12 +301,12 @@ export async function createEngine(bankBytes,rulesInput){
   function summarize(h,teamNumber=null){return summaryOf(session(h),teamNumber);}
   function standings(h){
     const s=session(h);if(s.settings.mode!=="classroom")return [];
-    const rows=Array.from({length:s.settings.teams},(_,i)=>({team:i,label:r.progress.team_labels[i],...summaryOf(s,i)}));
+    const rows=Array.from({length:s.settings.teams},(_,i)=>({team:i,label:teamLabels[i],...summaryOf(s,i)}));
     return rows.map(a=>({...a,rank:s.phase==="complete"?1+rows.filter(b=>b.points>a.points).length:null}));
   }
   function view(h,now=Date.now()){
     const s=session(h);tickState(s,now);const x=current(s),q=getQ(s);
-    const base={id:s.id,mode:s.settings.mode,phase:s.phase,position:s.cursor+1,total:s.slots.length,team:x.slot.team??null,teamLabel:x.slot.team===undefined?null:r.progress.team_labels[x.slot.team],round:x.slot.round===undefined?null:x.slot.round+1,timerSeconds:s.settings.timerSeconds,remainingSeconds:s.deadline===null?null:Math.max(0,Math.ceil((s.deadline-s.lastNow)/1000)),summary:summaryOf(s),standings:standings(h)};
+    const base={id:s.id,mode:s.settings.mode,phase:s.phase,position:s.cursor+1,total:s.slots.length,team:x.slot.team??null,teamLabel:x.slot.team===undefined?null:teamLabels[x.slot.team],round:x.slot.round===undefined?null:x.slot.round+1,timerSeconds:s.settings.timerSeconds,remainingSeconds:s.deadline===null?null:Math.max(0,Math.ceil((s.deadline-s.lastNow)/1000)),summary:summaryOf(s),standings:standings(h)};
     if(s.phase==="complete"||s.phase==="awaiting_start")return base;
     if(s.phase==="feedback")return {...base,feedback:entryReview(s,x,s.cursor)};
     return {...base,question:{id:q.id,unitName:q.unit_name,category:q.primary_category,difficulty:q.difficulty,prompt:q.prompt,stimulus:q.stimulus??null,options:x.order.map((o,i)=>({displayedIndex:i,text:x.removed.includes(o)?null:q.options[o],removed:x.removed.includes(o)}))},selectedDisplayedIndex:s.selected===null?null:x.order.indexOf(s.selected),aids:{...aid(s),canTwoOptions:isPending(s)&&!!aid(s).twoOptions&&!x.assisted&&!x.swapped,canSwap:!!availableSwap(s)}};
@@ -376,7 +379,7 @@ export async function createEngine(bankBytes,rulesInput){
     const s=session(h);assert(s.phase==="complete","Η εξαγωγή επιτρέπεται μετά την ολοκλήρωση.");
     const cell=v=>'"'+String(v??"").replace(/"/g,'""')+'"';
     const header=["mode","team","question_id","unit_id","category","difficulty","outcome","two_options","swap","points"];
-    const rows=s.slots.map(x=>{const q=byId.get(x.id);return [s.settings.mode,x.slot.team===undefined?"":r.progress.team_labels[x.slot.team],q.id,q.unit_id,q.primary_category,q.difficulty,x.result.outcome,x.assisted,x.swapped,x.result.points];});
+    const rows=s.slots.map(x=>{const q=byId.get(x.id);return [s.settings.mode,x.slot.team===undefined?"":teamLabels[x.slot.team],q.id,q.unit_id,q.primary_category,q.difficulty,x.result.outcome,x.assisted,x.swapped,x.result.points];});
     return [header,...rows].map(row=>row.map(cell).join(",")).join("\r\n")+"\r\n";
   }
   return Object.freeze({version:ENGINE_VERSION,bankHash:hash,metadata:freeze({count:qs.length,units:copy(bank.unit_map),categories:[...CATEGORIES],coreCount:r.bank.default_eligible_count,bankStatus:bank.status}),prepare,start,startQuestion,select,commit,pass,reveal,advance,twoOptions,swap,tick:(h,now=Date.now())=>tickState(session(h),now),view,summarize,standings,review,serialize,restore,emptyProgress,validateProgress,recordProgress,historyFrom,exportCSV});

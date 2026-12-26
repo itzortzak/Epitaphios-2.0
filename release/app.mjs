@@ -1,5 +1,6 @@
 import {createEngine,DIFF,CATEGORIES,MODES} from "../src/engine.mjs";
 import {createPersistence} from "../src/persistence.mjs";
+import {keyboardAction} from "../src/keyboard.mjs";
 
 const $=id=>document.getElementById(id);
 const main=$("main"), announce=$("announce");
@@ -9,7 +10,7 @@ const CATEGORY={INTRO:"Εισαγωγή",CONTENT:"Περιεχόμενο",INTERP
 const TEACHING={INTRO:"Εισαγωγή",P:"Πρωτότυπο και μετάφραση",TA:"Από μετάφραση",GENERAL:"Συνθετικές ερωτήσεις",CONTEXT:"Προαιρετικό ιστορικό πλαίσιο"};
 const OUTCOME={correct:"Σωστή απάντηση",wrong:"Λανθασμένη απάντηση",pass:"Παράλειψη",timeout:"Έληξε ο χρόνος"};
 const LETTER=["Α","Β","Γ","Δ"];
-const REVISION="1.0.1-rc.2";
+const BANK_REVISION="1.0.1-rc.2";
 const REPORT_REASONS={unclear:"Ασαφής διατύπωση",multiple:"Περισσότερες πιθανές απαντήσεις",key:"Αμφισβήτηση κλειδιού ή αιτιολόγησης",source:"Παραπομπή ή τεκμηρίωση",difficulty:"Διαβάθμιση δυσκολίας",readability:"Τεχνικό ζήτημα ή αναγνωσιμότητα"};
 const reports=new Map();
 const esc=s=>String(s??"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
@@ -46,7 +47,7 @@ function readSetup(){
   if(!storageLocked){storageChoice=$("storage").checked;classStorage=storageChoice&&$("classStorage").checked;}
 }
 function ensurePersistence(){
-  if(!persistence){persistence=createPersistence(engine,{optIn:storageChoice,classroomOptIn:classStorage,namespace:"release-1.0.1-rc.2"});storageLocked=true;}
+  if(!persistence){persistence=createPersistence(engine,{optIn:storageChoice,classroomOptIn:classStorage,namespace:"release-1.0.1-rc.3"});storageLocked=true;}
   return persistence;
 }
 function setup(preserve=false){
@@ -67,7 +68,7 @@ function setup(preserve=false){
   ${filter("difficulty","Δυσκολία",DIFF.map(d=>[d,DIFFICULTY[d]]))}
   <div class="actions">${btn("resetFilters","Επαναφορά φίλτρων","quiet")}</div>
   </section><aside class="panel"><h2>Πριν από την έναρξη</h2>
-  ${note("v1.0.1-rc.2: διαμορφωτική εκπαιδευτική χρήση. Εκκρεμούν ανεξάρτητος διδακτικός έλεγχος και εμπειρική αξιολόγηση. Δεν χρησιμοποιείται για επίσημη βαθμολόγηση.")}
+  ${note("v1.0.1-rc.3: διαμορφωτική εκπαιδευτική χρήση. Εκκρεμούν ανεξάρτητος διδακτικός έλεγχος και εμπειρική αξιολόγηση. Δεν χρησιμοποιείται για επίσημη βαθμολόγηση.")}
   <label class="check"><input type="checkbox" id="pilot"${checked(pilot)}><span>Επιβεβαιώνω την έγκριση του εκπαιδευτικού για διαμορφωτική χρήση.</span></label>
   <h3 style="margin-top:16px">Ιδιωτικότητα</h3><p class="small">Δεν απαιτούνται λογαριασμοί ή ονόματα. Χωρίς συναίνεση, η πρόοδος μένει μόνο στη μνήμη. Ο χρόνος συνεχίζει να μετρά εάν φύγεις από την παρτίδα.</p>
   <label class="check"><input id="storage" type="checkbox"${checked(storageChoice)}${disabled(storageLocked)}><span>Προαιρετική αποθήκευση στη συσκευή.</span></label>
@@ -105,7 +106,7 @@ function optionList(q,feedback=false,locked=false,selected=null){
   return `<div class="options" role="group" aria-label="Επιλογές απάντησης">${q.options.map(o=>{
     const i=o.displayedIndex,correct=feedback&&i===q.correctDisplayedIndex,wrong=feedback&&i===q.selectedDisplayedIndex&&!correct;
     const label=correct?"Σωστή επιλογή"+(i===q.selectedDisplayedIndex?" · Η απάντησή σου":""):wrong?"Η απάντησή σου":o.removed?"Αφαιρέθηκε με βοήθημα":"";
-    return `<button type="button" id="opt-${i}" class="option${o.removed?" removed":""}${correct?" correct":""}${wrong?" wrong":""}" data-action="select" data-index="${i}" aria-pressed="${(feedback?q.selectedDisplayedIndex:selected)===i}"${disabled(feedback||locked||o.removed)}><span class="option-key">${LETTER[i]}</span><span class="option-body">${esc(o.text??"Αφαιρέθηκε")}${label?`<span class="answer-label">${esc(label)}</span>`:""}</span></button>`;
+    return `<button type="button" id="opt-${i}" class="option${o.removed?" removed":""}${correct?" correct":""}${wrong?" wrong":""}" data-action="select" data-index="${i}" aria-pressed="${(feedback?q.selectedDisplayedIndex:selected)===i}"${!feedback&&!locked&&!o.removed?' aria-keyshortcuts="'+(i+1)+'"':""}${disabled(feedback||locked||o.removed)}><span class="option-key">${LETTER[i]}</span><span class="option-body">${esc(o.text??"Αφαιρέθηκε")}${label?`<span class="answer-label">${esc(label)}</span>`:""}</span></button>`;
   }).join("")}</div>`;
 }
 function reportForm(f){
@@ -133,12 +134,12 @@ function saveCSV(name,text){
 function reportCSV(){
   if(!reports.size)return;
   const cell=v=>'"'+String(v??"").replaceAll('"','""')+'"';
-  const lines=[["bank_revision","question_id","reason","mode"],...[...reports.values()].map(r=>[REVISION,r.id,r.reason,r.mode])];
-  saveCSV("Epitaphios_2.0_v1.0.1-rc.2_question_reports.csv",lines.map(r=>r.map(cell).join(",")).join("\r\n")+"\r\n");
+  const lines=[["bank_revision","question_id","reason","mode"],...[...reports.values()].map(r=>[BANK_REVISION,r.id,r.reason,r.mode])];
+  saveCSV("Epitaphios_2.0_v1.0.1-rc.3_question_reports.csv",lines.map(r=>r.map(cell).join(",")).join("\r\n")+"\r\n");
 }
 function help(){
   if(screen==="setup")readSetup();
-  viewPage('<section class="panel"><h1 id="screen-title" tabindex="-1">Οδηγίες χρήσης</h1><div class="help-grid"><article><h2>Για τον εκπαιδευτικό</h2><ol><li>Επίλεξε τρόπο, έκταση και φίλτρα της διδαγμένης ύλης.</li><li>Επιβεβαίωσε την έγκριση για διαμορφωτική χρήση. Έλεγξε τη σύνθεση πριν από την έναρξη.</li><li>Στη συνεργατική τάξη συντόνισε τις ομάδες στην ίδια συσκευή. Με χρονόμετρο εκκίνησε την ερώτηση όταν είναι έτοιμες.</li><li>Μετά από κάθε απάντηση, αποκάλυψε την αιτιολόγηση και τη σχετική παραπομπή.</li><li>Στο τέλος, ανασκόπησε τα λάθη και εξήγαγε ανώνυμα αποτελέσματα ή αναφορές για βελτίωση.</li></ol></article><article><h2>Για τον μαθητή</h2><ul><li>Διάβασε το ερώτημα και το αρχαίο χωρίο, όταν υπάρχει.</li><li>Επίλεξε μία απάντηση και υπέβαλέ την. Το πληκτρολόγιο 1–4 επιλέγει, Enter υποβάλλει ή συνεχίζει.</li><li>Στη Μελέτη μαθαίνεις χωρίς βαθμούς και χρονόμετρο. Στον Αγώνα η βοήθεια δύο επιλογών αποδίδει 60% της αξίας μιας σωστής απάντησης.</li><li>Μετά την αποκάλυψη, διάβασε την αιτιολόγηση και έλεγξε το κείμενο. Αν εντοπίσεις πρόβλημα, χρησιμοποίησε την αναφορά.</li></ul></article></div><div class="notice">Η έκδοση 1.0.1-rc.2 είναι διαμορφωτικό εργαλείο. Εκκρεμεί ανεξάρτητος διδακτικός έλεγχος. Δεν αξιολογεί επίσημα μαθητές και δεν υποκαθιστά το σχολικό κείμενο. Η δυσκολία δεν έχει ακόμη βαθμονομηθεί εμπειρικά.</div><div class="actions">'+btn("setup","Αρχική")+(handle?btn("returnGame","Επιστροφή στην παρτίδα","secondary"):"")+'</div></section>',"help");
+  viewPage('<section class="panel"><h1 id="screen-title" tabindex="-1">Οδηγίες χρήσης</h1><div class="help-grid"><article><h2>Για τον εκπαιδευτικό</h2><ol><li>Επίλεξε τρόπο, έκταση και φίλτρα της διδαγμένης ύλης.</li><li>Επιβεβαίωσε την έγκριση για διαμορφωτική χρήση. Έλεγξε τη σύνθεση πριν από την έναρξη.</li><li>Στη συνεργατική τάξη συντόνισε τις ομάδες στην ίδια συσκευή. Με χρονόμετρο εκκίνησε την ερώτηση όταν είναι έτοιμες.</li><li>Μετά από κάθε απάντηση, αποκάλυψε την αιτιολόγηση και τη σχετική παραπομπή.</li><li>Στο τέλος, ανασκόπησε τα λάθη και εξήγαγε ανώνυμα αποτελέσματα ή αναφορές για βελτίωση.</li></ol></article><article><h2>Για τον μαθητή</h2><ul><li>Διάβασε το ερώτημα και το αρχαίο χωρίο, όταν υπάρχει.</li><li>Επίλεξε μία απάντηση και υπέβαλέ την. Με την εστίαση στην εκφώνηση ή στις απαντήσεις, τα πλήκτρα 1–4 επιλέγουν απάντηση. Enter στην εκφώνηση ή στην επιλεγμένη απάντηση υποβάλλει ή συνεχίζει. Τα Tab και Shift+Tab μετακινούν την εστίαση στα στοιχεία χειρισμού.</li><li>Στη Μελέτη μαθαίνεις χωρίς βαθμούς και χρονόμετρο. Στον Αγώνα η βοήθεια δύο επιλογών αποδίδει 60% της αξίας μιας σωστής απάντησης.</li><li>Μετά την αποκάλυψη, διάβασε την αιτιολόγηση και έλεγξε το κείμενο. Αν εντοπίσεις πρόβλημα, χρησιμοποίησε την αναφορά.</li></ul></article></div><div class="notice">Η έκδοση 1.0.1-rc.3 είναι διαμορφωτικό εργαλείο. Εκκρεμεί ανεξάρτητος διδακτικός έλεγχος. Δεν αξιολογεί επίσημα μαθητές και δεν υποκαθιστά το σχολικό κείμενο. Η δυσκολία δεν έχει ακόμη βαθμονομηθεί εμπειρικά.</div><div class="actions">'+btn("setup","Αρχική")+(handle?btn("returnGame","Επιστροφή στην παρτίδα","secondary"):"")+'</div></section>',"help");
 }
 function openAux(fn){if(!engine)return;if(screen==="game"){if(!window.confirm("Μετάβαση σε άλλη οθόνη; Το χρονόμετρο, αν υπάρχει, συνεχίζει."))return;engine.view(handle);persistence.saveActive(handle);}fn();}
 
@@ -220,7 +221,7 @@ function leave(){
 function download(){
   const csv="\uFEFF"+engine.exportCSV(handle);
   const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
-  const a=document.createElement("a");a.href=url;a.download="Epitaphios_2.0_v1.0.1-rc.2_results.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+  const a=document.createElement("a");a.href=url;a.download="Epitaphios_2.0_v1.0.1-rc.3_results.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
 }
 function act(action,el){
   if(action==="mode"){readSetup();setMode(el.dataset.mode);setup();requestAnimationFrame(()=>main.querySelector(`[data-mode="${mode}"]`)?.focus());}
@@ -257,10 +258,11 @@ $("helpNav").addEventListener("click",()=>openAux(help));
 $("reportsNav").addEventListener("click",()=>openAux(showReports));
 $("contrast").addEventListener("click",()=>{const active=document.documentElement.classList.toggle("high-contrast");$("contrast").setAttribute("aria-pressed",String(active));});
 document.addEventListener("keydown",e=>{
-  if(e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||e.repeat||e.target.matches("input,textarea,select,[contenteditable=true]"))return;
-  if(screen==="game"&&["1","2","3","4"].includes(e.key)){e.preventDefault();command("select",Number(e.key)-1);}
-  else if(screen==="game"&&e.key==="Enter"&&(!e.target.closest("button,a,summary")||e.target.closest('.option[aria-pressed="true"]'))){const p=$("primary");if(p&&!p.disabled){e.preventDefault();p.click();}}
-  else if(e.key==="Escape"&&["game","plan","progress","results","reports","help"].includes(screen)){e.preventDefault();leave();}
+  const action=keyboardAction(e,screen,renderedPhase);
+  if(!action)return;
+  if(action.type==="select"){e.preventDefault();command("select",action.index);}
+  else if(action.type==="primary"){const p=$("primary");if(p&&!p.disabled){e.preventDefault();p.click();}}
+  else if(action.type==="leave"){e.preventDefault();leave();}
 });
 async function loadPayload(){
   // Offline builder embeds the exact bytes as base64; hosted release uses the unchanged repository data.
@@ -274,11 +276,11 @@ async function loadPayload(){
 }
 async function init(){
   try{
-    const [bytes,r]=await loadPayload();rules=r;engine=await createEngine(bytes,rules);if(rules.bank.revision!==REVISION)throw new Error("Μη συμβατή αναθεώρηση της τράπεζας ερωτήσεων.");
+    const [bytes,r]=await loadPayload();rules=r;engine=await createEngine(bytes,rules);if(rules.bank.revision!==BANK_REVISION)throw new Error("Μη συμβατή αναθεώρηση της τράπεζας ερωτήσεων.");
     config={filters:{},includeContext:false};setMode("practice");setup();
   }catch(err){
     console.error(err);
-    viewPage(`<section class="panel"><h1 id="screen-title" tabindex="-1">Δεν ήταν δυνατή η εκκίνηση</h1>${note(err.message,"error")}<p>Χρησιμοποίησε HTTPS, localhost ή το φορητό αρχείο v1.0.1-rc.2. Η ακεραιότητα της τράπεζας είναι απαραίτητη για την έναρξη.</p><button class="btn secondary" type="button" id="retry">Δοκιμή ξανά</button></section>`,"error");
+    viewPage(`<section class="panel"><h1 id="screen-title" tabindex="-1">Δεν ήταν δυνατή η εκκίνηση</h1>${note(err.message,"error")}<p>Χρησιμοποίησε HTTPS, localhost ή το φορητό αρχείο v1.0.1-rc.3. Η ακεραιότητα της τράπεζας είναι απαραίτητη για την έναρξη.</p><button class="btn secondary" type="button" id="retry">Δοκιμή ξανά</button></section>`,"error");
     $("retry").addEventListener("click",()=>location.reload());
   }
 }

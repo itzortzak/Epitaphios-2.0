@@ -298,7 +298,7 @@ test("Stage 5 regression — four team labels agree in live view, standings and 
 
 test("Stage 12 regression: UI release namespace is supported and isolated",()=>{
   const storage=fakeDisk(),h=launch({mode:"practice",length:5});
-  const old=["epitaphios2:v1:active:practice","epitaphios2:beta:v1:active:practice","epitaphios2:release:v1:active:practice","epitaphios2:release-1.0.1-rc.3:v1:active:practice","other-app"];
+  const old=["epitaphios2:v1:active:practice","epitaphios2:beta:v1:active:practice","epitaphios2:release:v1:active:practice","epitaphios2:release-1.0.1-rc.3:v1:active:practice","epitaphios2:release-1.0.1-rc.4:v1:active:practice","other-app"];
   for(const key of old)storage.map.set(key,"keep");
   const memory=createPersistence(engine,{namespace:RELEASE_NAMESPACE,storage});
   assert.equal(memory.saveActive(h).persisted,false);

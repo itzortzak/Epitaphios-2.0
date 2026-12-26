@@ -68,7 +68,7 @@ function setup(preserve=false){
   ${filter("difficulty","Δυσκολία",DIFF.map(d=>[d,DIFFICULTY[d]]))}
   <div class="actions">${btn("resetFilters","Επαναφορά φίλτρων","quiet")}</div>
   </section><aside class="panel"><h2>Πριν από την έναρξη</h2>
-  ${note("v1.0.1-rc.4: διαμορφωτική εκπαιδευτική χρήση. Εκκρεμούν ανεξάρτητος διδακτικός έλεγχος και εμπειρική αξιολόγηση. Δεν χρησιμοποιείται για επίσημη βαθμολόγηση.")}
+  ${note("v1.0.1: διαμορφωτική εκπαιδευτική χρήση. Εκκρεμούν ανεξάρτητος διδακτικός έλεγχος και εμπειρική αξιολόγηση. Δεν χρησιμοποιείται για επίσημη βαθμολόγηση.")}
   <label class="check"><input type="checkbox" id="pilot"${checked(pilot)}><span>Επιβεβαιώνω την έγκριση του εκπαιδευτικού για διαμορφωτική χρήση.</span></label>
   <h3 style="margin-top:16px">Ιδιωτικότητα</h3><p class="small">Δεν απαιτούνται λογαριασμοί ή ονόματα. Χωρίς συναίνεση, η πρόοδος μένει μόνο στη μνήμη. Ο χρόνος συνεχίζει να μετρά εάν φύγεις από την παρτίδα.</p>
   <label class="check"><input id="storage" type="checkbox"${checked(storageChoice)}${disabled(storageLocked)}><span>Προαιρετική αποθήκευση στη συσκευή.</span></label>
@@ -135,11 +135,11 @@ function reportCSV(){
   if(!reports.size)return;
   const cell=v=>'"'+String(v??"").replaceAll('"','""')+'"';
   const lines=[["bank_revision","question_id","reason","mode"],...[...reports.values()].map(r=>[BANK_REVISION,r.id,r.reason,r.mode])];
-  saveCSV("Epitaphios_2.0_v1.0.1-rc.4_question_reports.csv",lines.map(r=>r.map(cell).join(",")).join("\r\n")+"\r\n");
+  saveCSV("Epitaphios_2.0_v1.0.1_question_reports.csv",lines.map(r=>r.map(cell).join(",")).join("\r\n")+"\r\n");
 }
 function help(){
   if(screen==="setup")readSetup();
-  viewPage('<section class="panel"><h1 id="screen-title" tabindex="-1">Οδηγίες χρήσης</h1><div class="help-grid"><article><h2>Για τον εκπαιδευτικό</h2><ol><li>Επίλεξε τρόπο, έκταση και φίλτρα της διδαγμένης ύλης.</li><li>Επιβεβαίωσε την έγκριση για διαμορφωτική χρήση. Έλεγξε τη σύνθεση πριν από την έναρξη.</li><li>Στη συνεργατική τάξη συντόνισε τις ομάδες στην ίδια συσκευή. Με χρονόμετρο εκκίνησε την ερώτηση όταν είναι έτοιμες.</li><li>Μετά από κάθε απάντηση, αποκάλυψε την αιτιολόγηση και τη σχετική παραπομπή.</li><li>Στο τέλος, ανασκόπησε τα λάθη και εξήγαγε ανώνυμα αποτελέσματα ή αναφορές για βελτίωση.</li></ol></article><article><h2>Για τον μαθητή</h2><ul><li>Διάβασε το ερώτημα και το αρχαίο χωρίο, όταν υπάρχει.</li><li>Επίλεξε μία απάντηση και υπέβαλέ την. Με την εστίαση στην εκφώνηση ή στις απαντήσεις, τα πλήκτρα 1–4 επιλέγουν απάντηση. Enter στην εκφώνηση ή στην επιλεγμένη απάντηση υποβάλλει ή συνεχίζει. Τα Tab και Shift+Tab μετακινούν την εστίαση στα στοιχεία χειρισμού.</li><li>Στη Μελέτη μαθαίνεις χωρίς βαθμούς και χρονόμετρο. Στον Αγώνα η βοήθεια δύο επιλογών αποδίδει 60% της αξίας μιας σωστής απάντησης.</li><li>Μετά την αποκάλυψη, διάβασε την αιτιολόγηση και έλεγξε το κείμενο. Αν εντοπίσεις πρόβλημα, χρησιμοποίησε την αναφορά.</li></ul></article></div><div class="notice">Η έκδοση 1.0.1-rc.4 είναι διαμορφωτικό εργαλείο. Εκκρεμεί ανεξάρτητος διδακτικός έλεγχος. Δεν αξιολογεί επίσημα μαθητές και δεν υποκαθιστά το σχολικό κείμενο. Η δυσκολία δεν έχει ακόμη βαθμονομηθεί εμπειρικά.</div><div class="actions">'+btn("setup","Αρχική")+(handle?btn("returnGame","Επιστροφή στην παρτίδα","secondary"):"")+'</div></section>',"help");
+  viewPage('<section class="panel"><h1 id="screen-title" tabindex="-1">Οδηγίες χρήσης</h1><div class="help-grid"><article><h2>Για τον εκπαιδευτικό</h2><ol><li>Επίλεξε τρόπο, έκταση και φίλτρα της διδαγμένης ύλης.</li><li>Επιβεβαίωσε την έγκριση για διαμορφωτική χρήση. Έλεγξε τη σύνθεση πριν από την έναρξη.</li><li>Στη συνεργατική τάξη συντόνισε τις ομάδες στην ίδια συσκευή. Με χρονόμετρο εκκίνησε την ερώτηση όταν είναι έτοιμες.</li><li>Μετά από κάθε απάντηση, αποκάλυψε την αιτιολόγηση και τη σχετική παραπομπή.</li><li>Στο τέλος, ανασκόπησε τα λάθη και εξήγαγε ανώνυμα αποτελέσματα ή αναφορές για βελτίωση.</li></ol></article><article><h2>Για τον μαθητή</h2><ul><li>Διάβασε το ερώτημα και το αρχαίο χωρίο, όταν υπάρχει.</li><li>Επίλεξε μία απάντηση και υπέβαλέ την. Με την εστίαση στην εκφώνηση ή στις απαντήσεις, τα πλήκτρα 1–4 επιλέγουν απάντηση. Enter στην εκφώνηση ή στην επιλεγμένη απάντηση υποβάλλει ή συνεχίζει. Τα Tab και Shift+Tab μετακινούν την εστίαση στα στοιχεία χειρισμού.</li><li>Στη Μελέτη μαθαίνεις χωρίς βαθμούς και χρονόμετρο. Στον Αγώνα η βοήθεια δύο επιλογών αποδίδει 60% της αξίας μιας σωστής απάντησης.</li><li>Μετά την αποκάλυψη, διάβασε την αιτιολόγηση και έλεγξε το κείμενο. Αν εντοπίσεις πρόβλημα, χρησιμοποίησε την αναφορά.</li></ul></article></div><div class="notice">Η έκδοση 1.0.1 είναι διαμορφωτικό εργαλείο. Εκκρεμεί ανεξάρτητος διδακτικός έλεγχος. Δεν αξιολογεί επίσημα μαθητές και δεν υποκαθιστά το σχολικό κείμενο. Η δυσκολία δεν έχει ακόμη βαθμονομηθεί εμπειρικά.</div><div class="actions">'+btn("setup","Αρχική")+(handle?btn("returnGame","Επιστροφή στην παρτίδα","secondary"):"")+'</div></section>',"help");
 }
 function openAux(fn){if(!engine)return;if(screen==="game"){if(!window.confirm("Μετάβαση σε άλλη οθόνη; Το χρονόμετρο, αν υπάρχει, συνεχίζει."))return;engine.view(handle);persistence.saveActive(handle);}fn();}
 
@@ -221,7 +221,7 @@ function leave(){
 function download(){
   const csv="\uFEFF"+engine.exportCSV(handle);
   const url=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));
-  const a=document.createElement("a");a.href=url;a.download="Epitaphios_2.0_v1.0.1-rc.4_results.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+  const a=document.createElement("a");a.href=url;a.download="Epitaphios_2.0_v1.0.1_results.csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
 }
 function act(action,el){
   if(action==="mode"){readSetup();setMode(el.dataset.mode);setup();requestAnimationFrame(()=>main.querySelector(`[data-mode="${mode}"]`)?.focus());}
@@ -280,7 +280,7 @@ async function init(){
     config={filters:{},includeContext:false};setMode("practice");setup();
   }catch(err){
     console.error(err);
-    viewPage(`<section class="panel"><h1 id="screen-title" tabindex="-1">Δεν ήταν δυνατή η εκκίνηση</h1>${note(err.message,"error")}<p>Χρησιμοποίησε HTTPS, localhost ή το φορητό αρχείο v1.0.1-rc.4. Η ακεραιότητα της τράπεζας είναι απαραίτητη για την έναρξη.</p><button class="btn secondary" type="button" id="retry">Δοκιμή ξανά</button></section>`,"error");
+    viewPage(`<section class="panel"><h1 id="screen-title" tabindex="-1">Δεν ήταν δυνατή η εκκίνηση</h1>${note(err.message,"error")}<p>Χρησιμοποίησε HTTPS, localhost ή το φορητό αρχείο v1.0.1. Η ακεραιότητα της τράπεζας είναι απαραίτητη για την έναρξη.</p><button class="btn secondary" type="button" id="retry">Δοκιμή ξανά</button></section>`,"error");
     $("retry").addEventListener("click",()=>location.reload());
   }
 }

@@ -1,4 +1,4 @@
-/** Build a single local/offline v1.0.1-rc.4 HTML, without dependencies.
+/** Build a single local/offline v1.0.1 HTML, without dependencies.
  * Exact question bytes are embedded as base64; verification remains active.
  */
 import fs from "node:fs/promises";
@@ -17,5 +17,5 @@ const bank=(await read("data/revised-stage10/questions.json")).toString("base64"
 const rules=(await read("data/revised-stage10/game-rules.json")).toString("base64");
 const output=html.replace('<link rel="stylesheet" href="./release/style.css">',()=>'<style>'+css+'</style>')
  .replace('<script type="module" src="./release/app.mjs"></script>',()=>'<script type="application/octet-stream" id="embedded-bank">'+bank+'</script>\n<script type="application/octet-stream" id="embedded-rules">'+rules+'</script>\n<script type="module">'+app.replace(/<\/script/gi,"<\\/script")+'</script>');
-const dest=path.resolve(process.argv[2]??path.join(root,"Epitaphios_2.0_v1.0.1-rc.4.html"));
+const dest=path.resolve(process.argv[2]??path.join(root,"Epitaphios_2.0_v1.0.1.html"));
 await fs.writeFile(dest,output);console.log(dest+" · "+Buffer.byteLength(output)+" bytes");

@@ -1,0 +1,37 @@
+name: Publish v1.0.1
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-v1.0.1.yml'
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and verify exact approved artifacts
+        run: |
+          node scripts/build-release.mjs Epitaphios_2.0_v1.0.1.html
+          printf '%s  %s\n' '8606f85059c80411047d54d964c43b537229b54216fb14f1e0b36ff8e97622d1' 'Epitaphios_2.0_v1.0.1.html' | sha256sum -c -
+          printf '%s  %s\n' '98c42f6ef2a0a41d4e3be8da8a7628ed6c73fee62ef97c38012834b8a246950d' 'data/revised-stage10/questions.json' | sha256sum -c -
+          sha256sum Epitaphios_2.0_v1.0.1.html > Epitaphios_2.0_v1.0.1.html.sha256
+      - name: Publish stable release and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view v1.0.1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to overwrite."
+            exit 1
+          fi
+          gh release create v1.0.1 Epitaphios_2.0_v1.0.1.html Epitaphios_2.0_v1.0.1.html.sha256 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Epitaphios 2.0 v1.0.1 — Λόγος, πόλη, πολίτης" --notes-file docs/stage-13-release-notes.md --latest
+          gh release view v1.0.1 --repo "$GITHUB_REPOSITORY" --json tagName,isDraft,isPrerelease,assets,url

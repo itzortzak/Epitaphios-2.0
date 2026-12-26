@@ -6,8 +6,7 @@ authors:
   - given-names: Ioannis K.
     family-names: Tzortzakakis
     orcid: "https://orcid.org/0009-0002-6179-1582"
-version: 1.0.0
-date-released: 2026-12-25
+version: 1.0.1
+date-released: 2026-12-26
 repository-code: "https://github.com/itzortzak/Epitaphios-2.0"
-doi: "10.5281/zenodo.25635925"
 url: "https://itzortzak.github.io/Epitaphios-2.0/"

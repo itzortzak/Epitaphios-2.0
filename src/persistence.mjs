@@ -3,7 +3,8 @@
  * A clear operation explicitly removes only this project's own keys.
  */
 import {MODES} from "./engine.mjs";
-const PREFIXES=Object.freeze({alpha:"epitaphios2:v1:",beta:"epitaphios2:beta:v1:",release:"epitaphios2:release:v1:"});
+export const RELEASE_NAMESPACE="release-1.0.1-rc.4";
+const PREFIXES=Object.freeze({alpha:"epitaphios2:v1:",beta:"epitaphios2:beta:v1:",release:"epitaphios2:release:v1:",[RELEASE_NAMESPACE]:"epitaphios2:"+RELEASE_NAMESPACE+":v1:"});
 const modes=new Set(MODES);
 const assert=(ok,m)=>{if(!ok)throw new Error(m);};
 const checkMode=mode=>{assert(modes.has(mode),"Άγνωστος τρόπος παιχνιδιού.");return mode;};

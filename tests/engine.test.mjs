@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {createEngine,matchSlots,groupKey,sha256,seededRandom,shuffled} from "../src/engine.mjs";
-import {createPersistence} from "../src/persistence.mjs";
+import {createPersistence,RELEASE_NAMESPACE} from "../src/persistence.mjs";
 const bytes=readFileSync(new URL("../data/"+(["beta","revised","revised-stage10"].includes(process.env.EPITAPHIOS_TEST_DATA)?process.env.EPITAPHIOS_TEST_DATA+"/":"")+"questions.json",import.meta.url));
 const rules=JSON.parse(readFileSync(new URL("../data/"+(["beta","revised","revised-stage10"].includes(process.env.EPITAPHIOS_TEST_DATA)?process.env.EPITAPHIOS_TEST_DATA+"/":"")+"game-rules.json",import.meta.url),"utf8"));
 const bank=JSON.parse(bytes.toString("utf8")),byId=new Map(bank.questions.map(q=>[q.id,q]));
@@ -294,4 +294,22 @@ test("Stage 5 regression — four team labels agree in live view, standings and 
     assert(engine.pass(h,t+i));assert(engine.reveal(h,t+i));assert(engine.advance(h,t+i));
   }
   assert.deepEqual(engine.exportCSV(h).trim().split("\r\n").slice(1).map(row=>row.split(",")[1].replaceAll('"',"")),Array.from({length:16},(_,i)=>labels[i%4]));
+});
+
+test("Stage 12 regression: UI release namespace is supported and isolated",()=>{
+  const storage=fakeDisk(),h=launch({mode:"practice",length:5});
+  const old=["epitaphios2:v1:active:practice","epitaphios2:beta:v1:active:practice","epitaphios2:release:v1:active:practice","epitaphios2:release-1.0.1-rc.3:v1:active:practice","other-app"];
+  for(const key of old)storage.map.set(key,"keep");
+  const memory=createPersistence(engine,{namespace:RELEASE_NAMESPACE,storage});
+  assert.equal(memory.saveActive(h).persisted,false);
+  assert.equal(memory.loadActive("practice",t).id,h.id);
+  assert.deepEqual(storage.calls,{gets:0,sets:0,removes:0});
+  const disk=createPersistence(engine,{namespace:RELEASE_NAMESPACE,optIn:true,storage});
+  assert.equal(disk.saveActive(h).persisted,true);
+  assert.equal(createPersistence(engine,{namespace:RELEASE_NAMESPACE,optIn:true,storage}).loadActive("practice",t).id,h.id);
+  assert.equal(storage.map.has("epitaphios2:"+RELEASE_NAMESPACE+":v1:active:practice"),true);
+  disk.clear();
+  assert.equal(storage.map.has("epitaphios2:"+RELEASE_NAMESPACE+":v1:active:practice"),false);
+  for(const key of old)assert.equal(storage.map.get(key),"keep");
+  assert.throws(()=>createPersistence(engine,{namespace:"unknown-release",storage}));
 });

@@ -2,8 +2,8 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
-const rules = JSON.parse(readFileSync(new URL("../data/"+(process.env.EPITAPHIOS_TEST_DATA==="beta"?"beta/":"")+"game-rules.json", import.meta.url), "utf8"));
-const bytes = readFileSync(new URL("../data/"+(process.env.EPITAPHIOS_TEST_DATA==="beta"?"beta/":"")+"questions.json", import.meta.url));
+const rules = JSON.parse(readFileSync(new URL("../data/"+(["beta","revised","revised-stage10"].includes(process.env.EPITAPHIOS_TEST_DATA)?process.env.EPITAPHIOS_TEST_DATA+"/":"")+"game-rules.json", import.meta.url), "utf8"));
+const bytes = readFileSync(new URL("../data/"+(["beta","revised","revised-stage10"].includes(process.env.EPITAPHIOS_TEST_DATA)?process.env.EPITAPHIOS_TEST_DATA+"/":"")+"questions.json", import.meta.url));
 const bank = JSON.parse(bytes.toString("utf8"));
 const qs = bank.questions;
 assert.equal(createHash("sha256").update(bytes).digest("hex"), rules.bank.sha256, "bank SHA-256");

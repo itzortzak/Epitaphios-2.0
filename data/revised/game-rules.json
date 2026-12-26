@@ -1,0 +1,541 @@
+{
+  "design_version": "0.3.0",
+  "language": "el",
+  "project": "Epitaphios 2.0",
+  "subtitle": "Λόγος, πόλη, πολίτης",
+  "status": "stage3_design_for_teacher_review",
+  "bank": {
+    "filename": "data/revised/questions.json",
+    "schema_version": "1.1",
+    "expected_count": 500,
+    "correct_index_base": 0,
+    "sha256": "d98fc2ed2fe3aa5d32ce162c09e12329836bdd2f979dacb36b941eb1c9293169",
+    "github_blob_sha": "0bcca6b9dabc44ba59b278d424779d5258bd5a6c",
+    "status": "stage2_content_checked_teacher_review_pending",
+    "learner_release_gate": "teacher_approval_and_pilot_release_decision",
+    "require_explicit_provisional_pilot": true,
+    "default_eligible_modes": [
+      "INTRO",
+      "P",
+      "TA",
+      "GENERAL"
+    ],
+    "optional_context_mode": "CONTEXT",
+    "optional_context_units": [
+      "K34"
+    ],
+    "default_eligible_count": 486,
+    "revision": "1.0.1-rc.1"
+  },
+  "mode": {
+    "practice": {
+      "label": "Μελέτη",
+      "length_options": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "default_length": 10,
+      "min_length": 1,
+      "difficulty": "any_or_selected",
+      "score_points": false,
+      "feedback": "immediate_on_commit",
+      "prioritize_missed": true,
+      "allow_repeat_in_new_session": true,
+      "timer": false,
+      "aids": {
+        "two_options": 0,
+        "swap": 0
+      }
+    },
+    "challenge": {
+      "label": "Αγώνας γνώσεων",
+      "length_options": [
+        6,
+        9,
+        12
+      ],
+      "default_length": 12,
+      "difficulty_templates": {
+        "6": [
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "medium",
+          "hard"
+        ],
+        "9": [
+          "easy",
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "medium",
+          "medium",
+          "hard",
+          "hard"
+        ],
+        "12": [
+          "easy",
+          "easy",
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "medium",
+          "medium",
+          "medium",
+          "hard",
+          "hard",
+          "hard"
+        ]
+      },
+      "default_scope_slot_templates": {
+        "6": [
+          {
+            "difficulty": "easy",
+            "teaching_mode": "INTRO"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "GENERAL"
+          }
+        ],
+        "9": [
+          {
+            "difficulty": "easy",
+            "teaching_mode": "INTRO"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "GENERAL"
+          }
+        ],
+        "12": [
+          {
+            "difficulty": "easy",
+            "teaching_mode": "INTRO"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "GENERAL"
+          }
+        ]
+      },
+      "continue_on_wrong": true,
+      "aids": {
+        "two_options": 1,
+        "swap": 1
+      },
+      "timer_options_seconds": [
+        0,
+        30,
+        45,
+        60,
+        90
+      ],
+      "default_timer_seconds": 0,
+      "feedback": "immediate_on_commit",
+      "mixed_difficulty_requires_confirmation": true,
+      "no_aid_combination_same_slot": true,
+      "swap_timer_restarts_if_enabled": true,
+      "min_length": 6
+    },
+    "classroom": {
+      "label": "Συνεργατική τάξη",
+      "team_count_options": [
+        2,
+        3,
+        4
+      ],
+      "default_teams": 2,
+      "questions_per_team_options": [
+        4,
+        6,
+        8
+      ],
+      "default_questions_per_team": 6,
+      "difficulty_templates": {
+        "4": [
+          "easy",
+          "medium",
+          "medium",
+          "hard"
+        ],
+        "6": [
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "hard",
+          "hard"
+        ],
+        "8": [
+          "easy",
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "medium",
+          "hard",
+          "hard"
+        ]
+      },
+      "default_scope_round_templates": {
+        "4": [
+          {
+            "difficulty": "easy",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "GENERAL"
+          }
+        ],
+        "6": [
+          {
+            "difficulty": "easy",
+            "teaching_mode": "INTRO"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "GENERAL"
+          }
+        ],
+        "8": [
+          {
+            "difficulty": "easy",
+            "teaching_mode": "INTRO"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "easy",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "TA"
+          },
+          {
+            "difficulty": "medium",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "P"
+          },
+          {
+            "difficulty": "hard",
+            "teaching_mode": "GENERAL"
+          }
+        ]
+      },
+      "schedule": "round_robin",
+      "equal_difficulty_by_round": true,
+      "equal_mode_by_round_in_default_scope": true,
+      "teacher_controls_reveal": true,
+      "aids_per_team": {
+        "two_options": 1,
+        "swap": 0
+      },
+      "timer_options_seconds": [
+        0,
+        30,
+        45,
+        60,
+        90
+      ],
+      "default_timer_seconds": 0,
+      "equal_distribution_mandatory": true,
+      "mixed_plan_requires_confirmation": true,
+      "no_speed_tiebreaker": true,
+      "local_same_device_only": true
+    }
+  },
+  "scoring": {
+    "base_points": {
+      "easy": 100,
+      "medium": 150,
+      "hard": 200
+    },
+    "two_options_multiplier": 0.6,
+    "wrong_points": 0,
+    "pass_points": 0,
+    "timeout_points": 0,
+    "speed_bonus": 0,
+    "negative_points": false,
+    "practice_points": 0,
+    "swap_multiplier": 1,
+    "swap_counted_as_answer": false,
+    "raw_accuracy_denominator": "all_completed_slots_including_pass_and_timeout",
+    "unassisted_denominator": "completed_slots_without_two_options_including_pass_and_timeout",
+    "if_no_unassisted": "not_available",
+    "assisted_correct_counts_as_raw_correct": true,
+    "score_percent_denominator": "sum_base_points_of_accepted_plan",
+    "team_tie": "shared_place",
+    "rounding": "integer_points_percent_one_decimal"
+  },
+  "selection": {
+    "group_key": "session_exclusion_group_or_id",
+    "group_key_namespace": "group: or id:",
+    "unique_across_session": true,
+    "strict_scope_filters": [
+      "unit_id",
+      "primary_category",
+      "teaching_mode",
+      "difficulty"
+    ],
+    "within_dimension": "OR",
+    "across_dimensions": "AND",
+    "explicit_context_opt_in": true,
+    "context_never_added_by_fallback": true,
+    "default_scope_template_filters_required": "exact_default_scope_no_extra_filters",
+    "filtered_scope_template": "difficulty_only_for_challenge_and_team_rounds_no_mode_quota",
+    "strict_template_first": true,
+    "algorithm": "maximum_bipartite_matching_slots_to_unique_groups",
+    "classroom_match_all_teams_at_once": true,
+    "candidate_order_priority": [
+      "missed_in_practice",
+      "unseen_or_not_recent",
+      "randomized_with_saved_seed"
+    ],
+    "recent_sessions_soft": 2,
+    "concept_group_diversity": "soft_when_feasible",
+    "shuffled_options": true,
+    "preserve_original_option_index": true,
+    "shuffle_no_position_quota": true,
+    "swap_same_slot_difficulty_and_mode_if_specified": true,
+    "swap_blocks_outgoing_id_and_group": true,
+    "swap_block_used_and_reserved_groups": true,
+    "swap_disabled_without_valid_candidate": true,
+    "no_group_relaxation": true,
+    "if_unsatisfiable": "offer_shorter_or_mixed_plan_with_explicit_acceptance_never_expand_filters",
+    "practice_shorter_min": 1,
+    "min_challenge_length": 6,
+    "min_team_length": 4,
+    "mixed_mode": "keep_original_filters_and_global_exclusion_groups; classroom_equal_per_round; default_scope_modes_preserved_if_mixed",
+    "mixed_offer_requires_confirmation": true,
+    "never_auto_change_team_count": true,
+    "full_default_scope_includes_general_units_as_own_questions": true
+  },
+  "feedback": {
+    "show": [
+      "correct_answer",
+      "explanation",
+      "source_citation",
+      "chapter_reference_when_available",
+      "difficulty",
+      "category"
+    ],
+    "no_correct_answer_before_commit": true,
+    "show_stimulus_verbatim_from_bank_if_present": true,
+    "translation_scope_never_turn_into_grammar_assessment": true,
+    "question_state": [
+      "presented",
+      "committed_or_passed_or_timed_out",
+      "feedback_revealed",
+      "advanced"
+    ],
+    "team_reveal": "after_commit_by_teacher_button",
+    "avoid_feedback_animation_requiring_motion": true,
+    "repeat_missed_new_session": true
+  },
+  "progress": {
+    "storage": "localStorage_opt_in_or_session_memory",
+    "persist_active_session_if_opted_in": true,
+    "data_version": 1,
+    "export": "optional_anonymous_csv",
+    "no_names_required": true,
+    "no_network_tracking": true,
+    "no_accounts": true,
+    "question_id_keyed": true,
+    "separate_practice_challenge_classroom_stats": true,
+    "review_after_session": true,
+    "teacher_can_reset": true,
+    "active_session_bank_hash_guard": true,
+    "storage_unavailable": "memory_with_notice",
+    "classroom_store_default": false,
+    "team_labels": "Α, Β, Γ, Δ",
+    "no_real_student_names": true
+  },
+  "accessibility": {
+    "target": "WCAG 2.2 AA design target (not audited)",
+    "timer_off_default": true,
+    "keyboard": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "Enter",
+      "Escape"
+    ],
+    "no_color_only": true,
+    "focus_visible": true,
+    "reduced_motion": true,
+    "sound_default": false,
+    "high_contrast": true,
+    "touch_minimum_css_px": 44,
+    "greek_polytonic": true,
+    "announce_feedback_in_live_region": true,
+    "kbd_shortcuts_not_while_typing": true
+  },
+  "visual_identity": {
+    "theme": "limestone_ink_civic_dialogue",
+    "colors": {
+      "canvas": "#F6F2E9",
+      "surface": "#FFFFFF",
+      "ink": "#172B3B",
+      "muted": "#485A64",
+      "accent": "#174F54",
+      "accent_hover": "#103B40",
+      "contrast_surface": "#E6EDEB",
+      "border": "#71817F",
+      "correct": "#17633C",
+      "incorrect": "#A12B36",
+      "focus": "#245DA8"
+    },
+    "typography": {
+      "heading": "Georgia, serif",
+      "body": "system-ui, sans-serif",
+      "polytonic_fallback": "Georgia, Times New Roman, serif"
+    },
+    "decorative_assets": "original_CSS_only_or_verified_public_domain_assets_later",
+    "sound": "off_no_music_added",
+    "avoid": [
+      "gladiatorial_combat",
+      "war_glorification",
+      "gamification_of_death",
+      "false_archaeological_reconstructions"
+    ]
+  },
+  "release": {
+    "stack": "Static HTML/CSS/JavaScript ES modules",
+    "hosting_candidate": "GitHub Pages",
+    "backend": false,
+    "offline": "portable_html_later; cache_only_after_tests",
+    "local_teacher_mode": true,
+    "remote_multiplayer": false,
+    "public_distribution_requires_approval": true,
+    "official_assessment": false,
+    "license_pending": true,
+    "github_repo": "https://github.com/itzortzak/Epitaphios-2.0",
+    "stage3_scope": "design_config_and_feasibility_check_not_game_engine"
+  }
+}

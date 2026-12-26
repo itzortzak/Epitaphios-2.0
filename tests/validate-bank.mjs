@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-const bank = JSON.parse(readFileSync(new URL("../data/"+(process.env.EPITAPHIOS_TEST_DATA==="beta"?"beta/":"")+"questions.json", import.meta.url), "utf8"));
+const bank = JSON.parse(readFileSync(new URL("../data/"+(["beta","revised","revised-stage10"].includes(process.env.EPITAPHIOS_TEST_DATA)?process.env.EPITAPHIOS_TEST_DATA+"/":"")+"questions.json", import.meta.url), "utf8"));
 const { questions, question_count, sources, unit_map } = bank;
 const norm = s => s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
 assert.equal(bank.correct_index_base, 0);
@@ -49,7 +49,7 @@ for (const q of questions) {
   groups.add(q.session_exclusion_group);
 }
 assert.deepEqual(counts,[125,125,125,125]);
-assert.deepEqual(difficulty,{"easy":86,"medium":255,"hard":159});
+assert.deepEqual(difficulty,bank.stage10_review?{"easy":88,"medium":267,"hard":145}:{"easy":86,"medium":255,"hard":159});
 assert.deepEqual(batches,{stage1:250,stage2:250});
 assert.equal(modes.P,302);
 assert.equal(modes.TA,132);

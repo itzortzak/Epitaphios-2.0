@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "EPT-I-001",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "5–8",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-002",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "8, 18",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-003",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "8, 16–17",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-004",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "8",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-005",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "8–13",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-006",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "22–23",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-007",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "22–23",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-008",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "13–15",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-009",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "13–15",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-010",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "18–21",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-011",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "5–8",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-012",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "10–11",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-013",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "16–17",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-014",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "8–13",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-015",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "16–17",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-016",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "18–21",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-017",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "6, 8",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-018",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "10",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-019",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "10–11",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-020",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "10–11",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-021",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "12–14",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-022",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "13–14",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-023",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "8",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-024",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "8, 15",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-025",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "6",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-026",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "14–15",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-027",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "9–14",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-I-028",
+    "mode": "INTRO",
+    "source": "oedv_intro",
+    "printed_pages": "14–15",
+    "reference": null,
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-001",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-002",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-003",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-004",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-005",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-006",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-007",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-008",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-009",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-010",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-011",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-012",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-013",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K34-014",
+    "mode": "CONTEXT",
+    "source": "school_1981",
+    "printed_pages": "23",
+    "reference": "2.34",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "printed_page_range"
+  },
+  {
+    "id": "EPT-K35-001",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-002",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-003",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-004",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-005",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-006",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-007",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-008",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-009",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-010",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-011",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-012",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-013",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-014",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-015",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-016",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-017",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-018",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-019",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-020",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-021",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K35-022",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.35",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-001",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-002",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-003",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-004",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-005",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-006",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-007",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-008",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-009",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-010",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-011",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-012",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-013",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-014",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-015",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-016",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-017",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-018",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-019",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-020",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-021",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K36-022",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "225",
+    "reference": "2.36",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-001",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-002",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-003",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-004",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-005",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-006",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-007",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-008",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-009",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-010",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-011",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-012",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-013",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-014",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-015",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-016",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-017",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-018",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-019",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-020",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-021",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-022",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-023",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-024",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-025",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-026",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-027",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-028",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-029",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-030",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-031",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-032",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-033",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-034",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-035",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-036",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-037",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-038",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-039",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-040",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-041",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-042",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-043",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-044",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-045",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-046",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-047",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-048",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-049",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-050",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-051",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-052",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-053",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-054",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-055",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-056",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-057",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-058",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-059",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-060",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-061",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-062",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-063",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K37-064",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-001",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-002",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-003",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-004",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-005",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-006",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-007",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-008",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-009",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-010",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-011",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-012",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-013",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-014",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-015",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-016",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-017",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-018",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-019",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-020",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-021",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-022",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-023",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-024",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-025",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-026",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-027",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-028",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-029",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-030",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-031",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-032",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-033",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-034",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-035",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-036",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-037",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-038",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-039",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K38-040",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.38",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-001",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-002",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-003",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-004",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-005",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-006",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-007",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-008",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-009",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-010",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-011",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-012",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-013",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-014",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-015",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-016",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-017",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-018",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-019",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-020",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-021",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-022",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-023",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-024",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-025",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-026",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-027",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-028",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-029",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-030",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-031",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-032",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-033",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-034",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-035",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-036",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-037",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-038",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-039",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-040",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-041",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-042",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-043",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-044",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-045",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-046",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-047",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-048",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-049",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-050",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-051",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-052",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K39-053",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.39",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-001",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-002",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-003",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-004",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-005",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-006",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-007",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-008",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-009",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-010",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-011",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-012",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-013",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-014",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-015",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-016",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-017",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-018",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-019",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-020",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-021",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-022",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-023",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-024",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-025",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-026",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-027",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-028",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-029",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-030",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-031",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-032",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-033",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-034",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-035",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-036",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-037",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-038",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-039",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-040",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-041",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-042",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-043",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-044",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-045",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-046",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-047",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-048",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-049",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-050",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-051",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-052",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-053",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-054",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-055",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-056",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-057",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-058",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-059",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-060",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-061",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-062",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-063",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-064",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-065",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-066",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-067",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-068",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-069",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-070",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-071",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-072",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-073",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-074",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-075",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-076",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-077",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-078",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-079",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K40-080",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "228, 229",
+    "reference": "2.40",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-001",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-002",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-003",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-004",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-005",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-006",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-007",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-008",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-009",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-010",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-011",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-012",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-013",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-014",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-015",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-016",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-017",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-018",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-019",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-020",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-021",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-022",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-023",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-024",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-025",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-026",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-027",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-028",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-029",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-030",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-031",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-032",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-033",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-034",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-035",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-036",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-037",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-038",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-039",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-040",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-041",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-042",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-043",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-044",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-045",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-046",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-047",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-048",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-049",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-050",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-051",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-052",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-053",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-054",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-055",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-056",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-057",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-058",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-059",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-060",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-061",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-062",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-063",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-064",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K41-065",
+    "mode": "P",
+    "source": "school_b",
+    "printed_pages": "230, 231",
+    "reference": "2.41",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-001",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-002",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-003",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-004",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-005",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-006",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-007",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-008",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-009",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-010",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-011",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-012",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-013",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-014",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-015",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-016",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-017",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-018",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.42",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K42-019",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "231, 233",
+    "reference": "2.41, 2.42, 2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-001",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-002",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-003",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-004",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-005",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-006",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-007",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-008",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-009",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-010",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-011",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-012",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-013",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-014",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-015",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-016",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-017",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-018",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K43-019",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233",
+    "reference": "2.43",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-001",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-002",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-003",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-004",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-005",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-006",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-007",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-008",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-009",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-010",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-011",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-012",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-013",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-014",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-015",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-016",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-017",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K44-018",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-001",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-002",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-003",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-004",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-005",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-006",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-007",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-008",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-009",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-010",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-011",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-012",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-013",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-014",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-015",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K45-016",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44, 2.45",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-001",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-002",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-003",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-004",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-005",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-006",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-007",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-008",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-009",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-010",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-011",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-012",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-013",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-014",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-015",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "235",
+    "reference": "2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-K46-016",
+    "mode": "TA",
+    "source": "school_b",
+    "printed_pages": "233, 235",
+    "reference": "2.44, 2.46",
+    "page_range_check": "pass",
+    "mode_check": "pass",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-001",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235",
+    "reference": "2.35, 2.36, 2.37, 2.38, 2.39, 2.40, 2.41, 2.42, 2.43, 2.44, 2.45, 2.46",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-002",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.37, 2.40",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-003",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.38, 2.40",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-004",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "224, 225, 230, 231, 234, 235",
+    "reference": "2.35, 2.41, 2.46",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-005",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 232, 233",
+    "reference": "2.37, 2.43",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-006",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229, 230, 231, 232, 233",
+    "reference": "2.37, 2.38, 2.39, 2.40, 2.41, 2.42",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-007",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229, 234, 235",
+    "reference": "2.37, 2.40, 2.46",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-008",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 234, 235",
+    "reference": "2.37, 2.45",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-009",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "228, 229, 230, 231",
+    "reference": "2.40, 2.41",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-010",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227",
+    "reference": "2.37",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-011",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "232, 233, 234, 235",
+    "reference": "2.43, 2.46",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-012",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235",
+    "reference": "2.35, 2.36, 2.37, 2.38, 2.39, 2.40, 2.41, 2.42, 2.43, 2.44, 2.45, 2.46",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-013",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "230, 231, 232, 233, 234, 235",
+    "reference": "2.42, 2.43, 2.44, 2.45",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-014",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "224, 225, 228, 229",
+    "reference": "2.35, 2.40",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-015",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.37, 2.40",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-016",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.37, 2.38, 2.39",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-017",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229",
+    "reference": "2.37, 2.40",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-018",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "230, 231, 232, 233",
+    "reference": "2.41, 2.43",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-019",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "230, 231, 232, 233",
+    "reference": "2.41, 2.42",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-020",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 232, 233, 234, 235",
+    "reference": "2.37, 2.44",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-021",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229, 230, 231",
+    "reference": "2.39, 2.41",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-022",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "226, 227, 228, 229, 232, 233, 234, 235",
+    "reference": "2.39, 2.44",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-023",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "224, 225, 230, 231",
+    "reference": "2.36, 2.41",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  },
+  {
+    "id": "EPT-G-024",
+    "mode": "GENERAL",
+    "source": "school_b",
+    "printed_pages": "224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235",
+    "reference": "2.35, 2.36, 2.37, 2.38, 2.39, 2.40, 2.41, 2.42, 2.43, 2.44, 2.45, 2.46",
+    "page_range_check": "pass",
+    "mode_check": "not_applicable",
+    "marker_check": "chapter_page_overlap"
+  }
+]

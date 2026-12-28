@@ -1,0 +1,609 @@
+{
+  "date": "2026-12-28",
+  "changes": [
+    {
+      "id": "EPT-K42-019",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_b",
+            "printed_pages": "231, 233",
+            "citation": "(Θουκυδίδης χ.χ.: 231, 233, Ιστορία 2.41, 2.42, 2.43)",
+            "chapter_reference": "2.41, 2.42, 2.43",
+            "original_text_pages": "230, 232",
+            "translation_pages": "231, 233",
+            "supplementary_refs": [
+              {
+                "id": "yap",
+                "printed_pages": "51–53"
+              },
+              {
+                "id": "school_1981",
+                "printed_pages": "27, 28, 31",
+                "note": "Αντιπαραβολή με το αρχαίο κείμενο."
+              }
+            ],
+            "primary_text_check": {
+              "source_id": "school_1981",
+              "printed_pages": "27, 28, 31",
+              "chapter_reference": "2.41, 2.42, 2.43",
+              "citation": "(Θουκυδίδης 1981: 27, 28, 31, Ιστορία 2.41, 2.42, 2.43)"
+            }
+          },
+          "after": {
+            "id": "school_b",
+            "printed_pages": "231, 233",
+            "citation": "(Θουκυδίδης χ.χ.: 231, 233, Ιστορία 2.41, 2.42, 2.43)",
+            "chapter_reference": "2.41, 2.42, 2.43",
+            "original_text_pages": "230, 232",
+            "translation_pages": "231, 233",
+            "supplementary_refs": [
+              {
+                "id": "yap",
+                "printed_pages": "48–57"
+              },
+              {
+                "id": "school_1981",
+                "printed_pages": "27, 28, 31",
+                "note": "Αντιπαραβολή με το αρχαίο κείμενο."
+              }
+            ],
+            "primary_text_check": {
+              "source_id": "school_1981",
+              "printed_pages": "27, 28, 31",
+              "chapter_reference": "2.41, 2.42, 2.43",
+              "citation": "(Θουκυδίδης 1981: 27, 28, 31, Ιστορία 2.41, 2.42, 2.43)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "EPT-K45-016",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_b",
+            "printed_pages": "233, 235",
+            "citation": "(Θουκυδίδης χ.χ.: 233, 235, Ιστορία 2.44, 2.45)",
+            "chapter_reference": "2.44, 2.45",
+            "original_text_pages": "232, 234",
+            "translation_pages": "233, 235",
+            "supplementary_refs": [
+              {
+                "id": "yap",
+                "printed_pages": "60–62"
+              },
+              {
+                "id": "school_1981",
+                "printed_pages": "31, 32",
+                "note": "Αντιπαραβολή με το αρχαίο κείμενο."
+              }
+            ],
+            "primary_text_check": {
+              "source_id": "school_1981",
+              "printed_pages": "31, 32",
+              "chapter_reference": "2.44, 2.45",
+              "citation": "(Θουκυδίδης 1981: 31, 32, Ιστορία 2.44, 2.45)"
+            }
+          },
+          "after": {
+            "id": "school_b",
+            "printed_pages": "233, 235",
+            "citation": "(Θουκυδίδης χ.χ.: 233, 235, Ιστορία 2.44, 2.45)",
+            "chapter_reference": "2.44, 2.45",
+            "original_text_pages": "232, 234",
+            "translation_pages": "233, 235",
+            "supplementary_refs": [
+              {
+                "id": "yap",
+                "printed_pages": "58–62"
+              },
+              {
+                "id": "school_1981",
+                "printed_pages": "31, 32",
+                "note": "Αντιπαραβολή με το αρχαίο κείμενο."
+              }
+            ],
+            "primary_text_check": {
+              "source_id": "school_1981",
+              "printed_pages": "31, 32",
+              "chapter_reference": "2.44, 2.45",
+              "citation": "(Θουκυδίδης 1981: 31, 32, Ιστορία 2.44, 2.45)"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "supplementary_review": [
+    {
+      "source": "yap",
+      "pages": "20–21",
+      "chapters": "2.34",
+      "count": 14,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "vlachos",
+      "pages": "5",
+      "chapters": "2.34",
+      "count": 14,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "23–24",
+      "chapters": "2.35",
+      "count": 22,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "23, 24",
+      "chapters": "2.35",
+      "count": 21,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "23, 24, 32",
+      "chapters": "2.35",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_b",
+      "pages": "224, 225, 234, 235",
+      "chapters": "2.35",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "25–26",
+      "chapters": "2.36",
+      "count": 22,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24",
+      "chapters": "2.36",
+      "count": 22,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "27–34",
+      "chapters": "2.37",
+      "count": 64,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26",
+      "chapters": "2.37",
+      "count": 65,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "34–36",
+      "chapters": "2.38",
+      "count": 40,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "26",
+      "chapters": "2.38",
+      "count": 39,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "26, 27",
+      "chapters": "2.38",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_b",
+      "pages": "226, 227, 228, 229",
+      "chapters": "2.38",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "38–40",
+      "chapters": "2.39",
+      "count": 53,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "26",
+      "chapters": "2.39",
+      "count": 53,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "41–46",
+      "chapters": "2.40",
+      "count": 80,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "26, 27",
+      "chapters": "2.40",
+      "count": 80,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "48–50",
+      "chapters": "2.41",
+      "count": 65,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "27",
+      "chapters": "2.41",
+      "count": 64,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26, 27",
+      "chapters": "2.41",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_b",
+      "pages": "226, 227, 230, 231",
+      "chapters": "2.41",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "51–53",
+      "chapters": "2.42",
+      "count": 18,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "28",
+      "chapters": "2.42",
+      "count": 18,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "48–57",
+      "chapters": "2.41, 2.42, 2.43",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "27, 28, 31",
+      "chapters": "2.41, 2.42, 2.43",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "54–57",
+      "chapters": "2.43",
+      "count": 19,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "28, 31",
+      "chapters": "2.43",
+      "count": 19,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "58–59",
+      "chapters": "2.44",
+      "count": 18,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "31",
+      "chapters": "2.44",
+      "count": 18,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "60–62",
+      "chapters": "2.45",
+      "count": 15,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "31, 32",
+      "chapters": "2.45",
+      "count": 14,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "23, 24, 31, 32",
+      "chapters": "2.45",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_b",
+      "pages": "224, 225, 234, 235",
+      "chapters": "2.45",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "58–62",
+      "chapters": "2.44, 2.45",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "31, 32",
+      "chapters": "2.44, 2.45",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "62–63",
+      "chapters": "2.46",
+      "count": 15,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "32",
+      "chapters": "2.46",
+      "count": 14,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "23, 24, 32",
+      "chapters": "2.46",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_b",
+      "pages": "224, 225, 234, 235",
+      "chapters": "2.46",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "31, 32",
+      "chapters": "2.44, 2.46",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "23, 24, 26, 27, 28, 31, 32",
+      "chapters": "2.35, 2.36, 2.37, 2.38, 2.39, 2.40, 2.41, 2.42, 2.43, 2.44, 2.45, 2.46",
+      "count": 3,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26, 27",
+      "chapters": "2.37, 2.40",
+      "count": 3,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "26, 27",
+      "chapters": "2.38, 2.40",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "23, 24, 27, 32",
+      "chapters": "2.35, 2.41, 2.46",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26, 28, 31",
+      "chapters": "2.37, 2.43",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26, 27, 28",
+      "chapters": "2.37, 2.38, 2.39, 2.40, 2.41, 2.42",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26, 27, 32",
+      "chapters": "2.37, 2.40, 2.46",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26, 31, 32",
+      "chapters": "2.37, 2.45",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "26, 27",
+      "chapters": "2.40, 2.41",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "yap",
+      "pages": "29",
+      "chapters": "2.37",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "28, 31, 32",
+      "chapters": "2.43, 2.46",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "28, 31, 32",
+      "chapters": "2.42, 2.43, 2.44, 2.45",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "23, 24, 26, 27",
+      "chapters": "2.35, 2.40",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26",
+      "chapters": "2.37, 2.38, 2.39",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "27, 28, 31",
+      "chapters": "2.41, 2.43",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "27, 28",
+      "chapters": "2.41, 2.42",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 26, 31",
+      "chapters": "2.37, 2.44",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "26, 27",
+      "chapters": "2.39, 2.41",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "26, 31",
+      "chapters": "2.39, 2.44",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    },
+    {
+      "source": "school_1981",
+      "pages": "24, 27",
+      "chapters": "2.36, 2.41",
+      "count": 1,
+      "status": "chapter_locator_checked",
+      "note": "Έλεγχος κεφαλαίου και εύρους σελίδων, όχι επαλήθευση κάθε ερμηνευτικής πρότασης."
+    }
+  ]
+}

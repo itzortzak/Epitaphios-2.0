@@ -52,7 +52,7 @@ async function choose(p,i=0){await p.locator("#opt-"+i).click();await p.locator(
 async function assertNoOverflow(p){assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);}
 async function screenshot(p,name){if(process.env.ALPHA_SCREENSHOTS){await fs.mkdir(process.env.ALPHA_SCREENSHOTS,{recursive:true});await p.screenshot({path:path.join(process.env.ALPHA_SCREENSHOTS,name+".png"),fullPage:true});}}
 test("setup: consent gate, original UI, keyboard and desktop layout",async()=>withPage(async p=>{
-  assert.match(await p.locator("footer").innerText(),/v1\.0\.2-rc\.3\s*·/);assert.equal(await p.locator("#prepare").isDisabled(),true);assert.equal(await p.locator("#resume").isDisabled(),true);
+  assert.match(await p.locator("footer").innerText(),/v1\.0\.2-rc\.4\s*·/);assert.equal(await p.locator("#prepare").isDisabled(),true);assert.equal(await p.locator("#resume").isDisabled(),true);
   assert.equal(await p.locator("#storage").isChecked(),false);assert.equal(await p.locator("#classStorage").isDisabled(),true);
   assert.equal(await p.locator('input[value="K34"]').isDisabled(),true);assert.equal(await p.locator('input[value="CONTEXT"]').isDisabled(),true);
   await assertNoOverflow(p);await screenshot(p,"desktop-setup");
@@ -157,7 +157,7 @@ test("v1.0.2-rc.4: question flags after reveal, deduplicate, anonymized CSV, rem
   assert.equal(await p.locator(".report-table tbody tr").count(),1);
   const event=p.waitForEvent("download");await p.locator('[data-action="reportCSV"]').click();const dl=await event;
   assert.equal(dl.suggestedFilename(),"Epitaphios_2.0_v1.0.2-rc.4_question_reports.csv");
-  const csv=await fs.readFile(await dl.path(),"utf8");assert.match(csv,/"1\.0\.2-rc\.3","EPT-[^"]+","key","practice"/);
+  const csv=await fs.readFile(await dl.path(),"utf8");assert.match(csv,/"1\.0\.2-rc\.4","EPT-[^"]+","key","practice"/);
   assert.equal(csv.trim().split("\r\n").length,2);assert.equal(await p.evaluate(()=>localStorage.length),0);
   await p.locator('[data-action="removeReport"]').click();assert.equal(await p.locator('[data-action="reportCSV"]').isDisabled(),true);
   await p.locator('[data-action="returnGame"]').click();assert.equal(await p.locator(".feedback").count(),1);

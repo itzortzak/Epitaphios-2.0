@@ -9,8 +9,8 @@
     "schema_version": "1.1",
     "expected_count": 500,
     "correct_index_base": 0,
-    "sha256": "5025f70627b09c7c6050a4820a51ad5e957627ab6bd84f7885ffd80ea459e4a6",
-    "github_blob_sha": "f80062568a38f466fde3affe6cfa0958810d1b72",
+    "sha256": "58429581bddbe4bdea38e4e02f7d72752522a89324947375e451ffd3443bbaa2",
+    "github_blob_sha": "3967943e73f247fe871493564ea186117ac0f4f5",
     "status": "stage2_content_checked_teacher_review_pending",
     "learner_release_gate": "teacher_approval_and_pilot_release_decision",
     "require_explicit_provisional_pilot": true,
@@ -25,7 +25,7 @@
       "K34"
     ],
     "default_eligible_count": 486,
-    "revision": "1.0.2-rc.3"
+    "revision": "1.0.2-rc.4"
   },
   "mode": {
     "practice": {

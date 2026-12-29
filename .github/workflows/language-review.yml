@@ -1,0 +1,27 @@
+name: Validate stage 14 language review candidate
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      EPITAPHIOS_TEST_DATA: revised-stage14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node tests/stage-14-review.mjs
+          node tests/stage-9-review.mjs
+          node tests/stage-10-review.mjs
+          node tests/stage-11-review.mjs
+          node tests/validate-bank.mjs
+          node tests/validate-design.mjs
+          node --test tests/engine.test.mjs
+      - run: npm install --no-save --no-package-lock playwright@1.51.1
+      - run: npx playwright install --with-deps chromium
+      - run: node --test tests/release-browser.cjs
